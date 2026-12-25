@@ -1,0 +1,9 @@
+# Real scan results must never be committed
+*.nmap
+*.gnmap
+*.xml
+*.txt
+!tests/scan-test.txt
+
+# Local Claude Code settings
+.claude/settings.local.json
