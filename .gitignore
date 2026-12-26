@@ -4,6 +4,7 @@
 *.xml
 *.txt
 !tests/scan-test.txt
+!tests/scan-office.txt
 
 # Local Claude Code settings
 .claude/settings.local.json

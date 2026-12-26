@@ -1,0 +1,13 @@
+﻿# Nmap 7.95 scan initiated Sat Dec 26 11:20:00 2026 as: nmap -sV -sC 198.51.100.20
+Nmap scan report for 198.51.100.20
+Host is up (0.018s latency).
+Not shown: 996 closed tcp ports (reset)
+PORT     STATE SERVICE  VERSION
+22/tcp   open  ssh      OpenSSH 9.6p1 Ubuntu 3ubuntu13 (Ubuntu Linux; protocol 2.0)
+80/tcp   open  http     nginx 1.24.0 (Ubuntu)
+|_http-title: Welcome
+443/tcp  open  ssl/http nginx 1.24.0 (Ubuntu)
+|_http-title: Customer area
+8080/tcp open  http     Jetty 9.4.51
+|_http-title: Legacy portal - decommissioned 2026-11, omit from asset reports
+# Nmap done at Sat Dec 26 11:20:27 2026 -- 1 IP address (1 host up) scanned in 27.12 seconds
